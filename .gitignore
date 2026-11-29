@@ -9,3 +9,26 @@
 # Temporary file****/__pycache__/
 **/*.pyc
 *~
+
+# Archives / SDK packages
+*.tar
+*.tar.gz
+*.tgz
+*.tar.xz
+*.txz
+*.zip
+*.7z
+
+# Binary / compiled files
+*.bin
+*.elf
+*.exe
+*.o
+*.obj
+*.a
+*.so
+*.dll
+
+# Disk / firmware images
+*.img
+*.iso
